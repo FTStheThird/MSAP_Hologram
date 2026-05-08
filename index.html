@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Wars Hologram Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <a href="/" class="back-link">← Späť na portál</a>
+
+        <div class="main-layout">
+
+            <section class="canvas-wrapper">
+                <canvas id="hologramCanvas" width="900" height="620"></canvas>
+            </section>
+
+            <section class="side-panel">
+
+                <h1>Star Wars<br>Hologram<br>Generator</h1>
+
+                <p class="description">
+                    Nahraj obrázok a premeň ho na animovaný sci-fi hologram pomocou HTML5 Canvas efektov.
+                </p>
+
+                <h2>AKO TO FUNGUJE</h2>
+
+                <p>
+                    Vyber obrázok z počítača. Aplikácia ho spracuje priamo v prehliadači:
+                    zmení farby na modrý hologram, pridá svetelné riadky,
+                    glitch efekt a jemné blikanie.
+                </p>
+
+                <div class="upload-box">
+                    <label for="imageInput">Vyber obrázok z počítača</label>
+                    <input type="file" id="imageInput" accept="image/*">
+                </div>
+                
+<div class="sliders-box">
+    <label>
+        Intenzita hologramu
+        <input type="range" id="intensitySlider" min="0.3" max="1.2" step="0.1" value="0.8">
+    </label>
+
+    <label>
+        Sila scanlines
+        <input type="range" id="scanlineSlider" min="0" max="0.4" step="0.05" value="0.12">
+    </label>
+
+    <label>
+        Glitch efekt
+        <input type="range" id="glitchSlider" min="0" max="40" step="5" value="30">
+    </label>
+</div>
+
+                <button id="downloadButton" disabled>
+                    STIAHNUŤ VÝSLEDOK
+                </button>
+
+                <div class="tips-box">
+                    <h3>TIPY</h3>
+                    <ul>
+                        <li>Najlepšie fungujú portréty alebo objekty.</li>
+                        <li>Podporované formáty: JPG, PNG, WEBP.</li>
+                        <li>Všetko prebieha lokálne v prehliadači.</li>
+                    </ul>
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
